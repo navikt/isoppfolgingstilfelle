@@ -94,7 +94,8 @@ class KafkaPersonhendelseConsumerServiceTest {
                 personhendelseTopicPartition to listOf(
                     kafkaPersonhendelseRecord,
                 )
-            )
+            ),
+            emptyMap(),
         )
         assertNull(oppfolgingstilfellePersonRepository.getDodsdato(personIdent))
         runBlocking {
@@ -121,7 +122,8 @@ class KafkaPersonhendelseConsumerServiceTest {
                 personhendelseTopicPartition to listOf(
                     kafkaPersonhendelseRecord,
                 )
-            )
+            ),
+            emptyMap(),
         )
         runBlocking {
             kafkaPersonhendelseConsumerService.pollAndProcessRecords(mockKafkaConsumerPersonhendelse)
@@ -141,7 +143,8 @@ class KafkaPersonhendelseConsumerServiceTest {
                 personhendelseTopicPartition to listOf(
                     kafkaPersonhendelseRecord,
                 )
-            )
+            ),
+            emptyMap(),
         )
         runBlocking {
             kafkaPersonhendelseConsumerService.pollAndProcessRecords(mockKafkaConsumerPersonhendelse)
@@ -168,7 +171,8 @@ class KafkaPersonhendelseConsumerServiceTest {
                 personhendelseTopicPartition to listOf(
                     kafkaPersonhendelseRecord,
                 )
-            )
+            ),
+            emptyMap(),
         )
         runBlocking {
             kafkaPersonhendelseConsumerService.pollAndProcessRecords(mockKafkaConsumerPersonhendelse)
@@ -184,7 +188,8 @@ class KafkaPersonhendelseConsumerServiceTest {
                 personhendelseTopicPartition to listOf(
                     kafkaPersonHendelseAnnulleringRecord,
                 )
-            )
+            ),
+            emptyMap(),
         )
         runBlocking {
             kafkaPersonhendelseConsumerService.pollAndProcessRecords(mockKafkaConsumerPersonhendelse)

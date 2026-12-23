@@ -77,7 +77,8 @@ class OppfolgingstilfelleCronjobKandidatTest {
             ConsumerRecord(SYKETILFELLEBIT_TOPIC, 0, i.toLong(), bit.id, bit)
         }
         every { mockKafkaConsumer.poll(any<Duration>()) } returns ConsumerRecords(
-            mapOf(topicPartition to records)
+            mapOf(topicPartition to records),
+            emptyMap(),
         )
         kafkaSyketilfellebitService.pollAndProcessRecords(consumer = mockKafkaConsumer)
         runBlocking { oppfolgingstilfelleCronjob.runJob() }

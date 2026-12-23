@@ -14,3 +14,4 @@ src/generated
 .DS_Store
 
 comparison/data
+/.sdkmanrc

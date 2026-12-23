@@ -106,7 +106,8 @@ class OppfolgingstilfelleSystemApiTest {
                     syketilfellebitTopicPartition to listOf(
                         kafkaSyketilfellebitRecordRelevantVirksomhet,
                     )
-                )
+                ),
+                emptyMap(),
             )
 
             syketilfellebitConsumer.pollAndProcessRecords(
@@ -160,7 +161,8 @@ class OppfolgingstilfelleSystemApiTest {
                             kafkaSyketilfelle,
                         )
                     )
-                )
+                ),
+                emptyMap(),
             )
 
             syketilfellebitConsumer.pollAndProcessRecords(
@@ -198,7 +200,8 @@ class OppfolgingstilfelleSystemApiTest {
                             kafkaSyketilfelle,
                         )
                     )
-                )
+                ),
+                emptyMap(),
             )
 
             syketilfellebitConsumer.pollAndProcessRecords(
@@ -236,7 +239,8 @@ class OppfolgingstilfelleSystemApiTest {
                             kafkaSyketilfelle,
                         )
                     )
-                )
+                ),
+                emptyMap(),
             )
 
             syketilfellebitConsumer.pollAndProcessRecords(
@@ -296,7 +300,8 @@ class OppfolgingstilfelleSystemApiTest {
                             kafkaSyketilfelle,
                         ),
                     )
-                )
+                ),
+                emptyMap(),
             )
 
             syketilfellebitConsumer.pollAndProcessRecords(
@@ -335,7 +340,8 @@ class OppfolgingstilfelleSystemApiTest {
                             ),
                         )
                     )
-                )
+                ),
+                emptyMap(),
             )
 
             syketilfellebitConsumer.pollAndProcessRecords(
