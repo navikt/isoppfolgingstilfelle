@@ -197,7 +197,8 @@ class KafkaSyketilfelleBitConsumerTest {
                 syketilfellebitTopicPartition to listOf(
                     kafkaSyketilfellebitRecordSykmeldingNy,
                 )
-            )
+            ),
+            emptyMap(),
         )
 
         kafkaSyketilfellebitService.pollAndProcessRecords(
@@ -243,7 +244,8 @@ class KafkaSyketilfelleBitConsumerTest {
                 syketilfellebitTopicPartition to listOf(
                     ConsumerRecord(SYKETILFELLEBIT_TOPIC, partition, 1, kafkaSyketilfellebit.id, kafkaSyketilfellebit),
                 )
-            )
+            ),
+            emptyMap(),
         )
 
         kafkaSyketilfellebitService.pollAndProcessRecords(consumer = mockKafkaConsumerSyketilfelleBit)
@@ -262,7 +264,8 @@ class KafkaSyketilfelleBitConsumerTest {
                     kafkaSyketilfellebitRecordRelevantVirksomhet,
                     kafkaSyketilfellebitRecordSykmeldingNy,
                 )
-            )
+            ),
+            emptyMap(),
         )
 
         kafkaSyketilfellebitService.pollAndProcessRecords(
@@ -301,7 +304,8 @@ class KafkaSyketilfelleBitConsumerTest {
                 syketilfellebitTopicPartition to listOf(
                     kafkaSyketilfellebitRecordSykmeldingNy,
                 )
-            )
+            ),
+            emptyMap(),
         )
 
         kafkaSyketilfellebitService.pollAndProcessRecords(
@@ -347,7 +351,8 @@ class KafkaSyketilfelleBitConsumerTest {
                     kafkaSyketilfellebitRecordEgenmelding,
                     sykepengebitRecord,
                 )
-            )
+            ),
+            emptyMap(),
         )
 
         kafkaSyketilfellebitService.pollAndProcessRecords(
@@ -363,7 +368,8 @@ class KafkaSyketilfelleBitConsumerTest {
                 syketilfellebitTopicPartition to listOf(
                     kafkaSyketilfellebitRecordEgenmeldingTombstone,
                 )
-            )
+            ),
+            emptyMap(),
         )
         kafkaSyketilfellebitService.pollAndProcessRecords(
             consumer = mockKafkaConsumerSyketilfelleBit,
@@ -403,7 +409,8 @@ class KafkaSyketilfelleBitConsumerTest {
                 syketilfellebitTopicPartition to listOf(
                     kafkaSyketilfellebitRecordEgenmelding,
                 )
-            )
+            ),
+            emptyMap(),
         )
         kafkaSyketilfellebitService.pollAndProcessRecords(
             consumer = mockKafkaConsumerSyketilfelleBit,
@@ -423,7 +430,8 @@ class KafkaSyketilfelleBitConsumerTest {
                 syketilfellebitTopicPartition to listOf(
                     kafkaSyketilfellebitRecordEgenmeldingTombstone,
                 )
-            )
+            ),
+            emptyMap(),
         )
         kafkaSyketilfellebitService.pollAndProcessRecords(
             consumer = mockKafkaConsumerSyketilfelleBit,
@@ -450,7 +458,8 @@ class KafkaSyketilfelleBitConsumerTest {
                 syketilfellebitTopicPartition to listOf(
                     kafkaSyketilfellebitRecordSykmeldingBekreftet,
                 )
-            )
+            ),
+            emptyMap(),
         )
         kafkaSyketilfellebitService.pollAndProcessRecords(
             consumer = mockKafkaConsumerSyketilfelleBit,
@@ -472,7 +481,8 @@ class KafkaSyketilfelleBitConsumerTest {
                 syketilfellebitTopicPartition to listOf(
                     kafkaSyketilfellebitRecordSykmeldingBekreftetTombstone,
                 )
-            )
+            ),
+            emptyMap(),
         )
         kafkaSyketilfellebitService.pollAndProcessRecords(
             consumer = mockKafkaConsumerSyketilfelleBit,
@@ -499,7 +509,8 @@ class KafkaSyketilfelleBitConsumerTest {
                 syketilfellebitTopicPartition to listOf(
                     nyereTilfellebitRecord,
                 )
-            )
+            ),
+            emptyMap(),
         )
         kafkaSyketilfellebitService.pollAndProcessRecords(
             consumer = mockKafkaConsumerSyketilfelleBit,
@@ -540,7 +551,8 @@ class KafkaSyketilfelleBitConsumerTest {
                 syketilfellebitTopicPartition to listOf(
                     kafkaSyketilfellebitRecordInntektsmelding,
                 )
-            )
+            ),
+            emptyMap(),
         )
 
         kafkaSyketilfellebitService.pollAndProcessRecords(
@@ -584,7 +596,8 @@ class KafkaSyketilfelleBitConsumerTest {
                 syketilfellebitTopicPartition to listOf(
                     kafkaSyketilfellebitRecordSykmeldingNyNoOrgNr,
                 )
-            )
+            ),
+            emptyMap(),
         )
 
         kafkaSyketilfellebitService.pollAndProcessRecords(
@@ -631,7 +644,8 @@ class KafkaSyketilfelleBitConsumerTest {
                 syketilfellebitTopicPartition to listOf(
                     kafkaSyketilfellebitRecordNotRelevant1,
                 )
-            )
+            ),
+            emptyMap(),
         )
 
         kafkaSyketilfellebitService.pollAndProcessRecords(
@@ -667,7 +681,8 @@ class KafkaSyketilfelleBitConsumerTest {
                     kafkaSyketilfellebitRecordRelevantVirksomhet,
                     kafkaSyketilfellebitRecordRelevantVirksomhetDuplicate,
                 )
-            )
+            ),
+            emptyMap(),
         )
 
         kafkaSyketilfellebitService.pollAndProcessRecords(

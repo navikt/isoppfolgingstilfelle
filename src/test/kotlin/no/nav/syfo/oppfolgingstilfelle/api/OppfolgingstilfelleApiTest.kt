@@ -128,7 +128,8 @@ class OppfolgingstilfelleApiTest {
                         syketilfellebitTopicPartition to listOf(
                             kafkaSyketilfellebitRecordRelevantVirksomhet,
                         )
-                    )
+                    ),
+                    emptyMap(),
                 )
 
                 syketilfellebitConsumer.pollAndProcessRecords(
@@ -182,7 +183,8 @@ class OppfolgingstilfelleApiTest {
                         syketilfellebitTopicPartition to listOf(
                             kafkaSyketilfellebitRecordRelevantVirksomhet,
                         )
-                    )
+                    ),
+                    emptyMap(),
                 )
 
                 syketilfellebitConsumer.pollAndProcessRecords(
@@ -225,7 +227,8 @@ class OppfolgingstilfelleApiTest {
                                 ),
                             )
                         )
-                    )
+                    ),
+                    emptyMap(),
                 )
 
                 syketilfellebitConsumer.pollAndProcessRecords(
@@ -270,7 +273,8 @@ class OppfolgingstilfelleApiTest {
                         syketilfellebitTopicPartition to listOf(
                             kafkaSyketilfellebitRecordRelevantSykmeldingBekreftet,
                         )
-                    )
+                    ),
+                    emptyMap(),
                 )
 
                 syketilfellebitConsumer.pollAndProcessRecords(
@@ -316,7 +320,8 @@ class OppfolgingstilfelleApiTest {
                             kafkaSyketilfellebitRecordRelevantVirksomhet,
                             kafkaSyketilfellebitRecordRelevantSykmeldingBekreftet,
                         )
-                    )
+                    ),
+                    emptyMap(),
                 )
 
                 syketilfellebitConsumer.pollAndProcessRecords(
@@ -365,13 +370,15 @@ class OppfolgingstilfelleApiTest {
                         syketilfellebitTopicPartition to listOf(
                             kafkaSyketilfellebitRecordRelevantVirksomhet,
                         )
-                    )
+                    ),
+                    emptyMap(),
                 ) andThen ConsumerRecords(
                     mapOf(
                         syketilfellebitTopicPartition to listOf(
                             kafkaSyketilfellebitRecordRelevantSykmeldingBekreftet,
                         )
-                    )
+                    ),
+                    emptyMap(),
                 )
 
                 syketilfellebitConsumer.pollAndProcessRecords(
@@ -462,7 +469,8 @@ class OppfolgingstilfelleApiTest {
                                 ),
                             )
                         )
-                    )
+                    ),
+                    emptyMap(),
                 )
 
                 syketilfellebitConsumer.pollAndProcessRecords(

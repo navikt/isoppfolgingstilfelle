@@ -135,7 +135,8 @@ class KafkaSykmeldingstatusConsumerTest {
                 statusendringTopicPartition to listOf(
                     kafkaStatusendring
                 )
-            )
+            ),
+            emptyMap(),
         )
 
         kafkaSykmeldingstatusService.pollAndProcessRecords(
@@ -167,7 +168,8 @@ class KafkaSykmeldingstatusConsumerTest {
                 statusendringTopicPartition to listOf(
                     kafkaStatusendring
                 )
-            )
+            ),
+            emptyMap(),
         )
 
         kafkaSykmeldingstatusService.pollAndProcessRecords(
@@ -195,7 +197,8 @@ class KafkaSykmeldingstatusConsumerTest {
                 statusendringTopicPartition to listOf(
                     kafkaStatusendringUnknownSykmelding
                 )
-            )
+            ),
+            emptyMap(),
         )
 
         kafkaSykmeldingstatusService.pollAndProcessRecords(
